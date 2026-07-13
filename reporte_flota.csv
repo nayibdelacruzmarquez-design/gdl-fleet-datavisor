@@ -1,0 +1,9 @@
+ID Vehículo,Modelo,Estado Operativo,Conductor,Batería (%),Velocidad (km/h),Ubicación (GPS),Alertas,Conexión
+102,Nissan Leaf,activo,Luis Cárdenas 4,75,5,"20.6261, -103.3985",OK,En Línea
+104,Nissan Leaf,inactivo,Juan Pérez 16,42,19,"20.675, -103.3537",Presión de Llantas,En Línea
+112,Nissan Leaf,activo,Luis Cárdenas 9,93,31,"20.7242, -103.4033",OK,En Línea
+118,Nissan Leaf,activo,Elena Rostova 12,93,69,"20.6125, -103.4411",OK,En Línea
+126,Nissan Leaf,activo,Sofía Mendoza 8,48,25,"20.6525, -103.2628",OK,En Línea
+127,Nissan Leaf,activo,Carlos García 10,66,27,"20.7037, -103.3949",OK,En Línea
+129,Nissan Leaf,activo,María Hernández 2,27,35,"20.6185, -103.4327",OK,En Línea
+130,Nissan Leaf,activo,María Hernández 2,68,38,"20.6146, -103.2592",OK,En Línea
